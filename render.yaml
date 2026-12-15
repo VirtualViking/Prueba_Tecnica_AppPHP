@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: mis-tareas
+    runtime: docker
+    plan: free
+    region: virginia
+    branch: main
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: Mis Tareas
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_TIMEZONE
+        value: America/Bogota
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: DB_CONNECTION
+        value: pgsql
+      # Valores secretos: Render los pide al crear el servicio, no van en el repositorio
+      - key: APP_KEY
+        sync: false
+      - key: DB_URL
+        sync: false
