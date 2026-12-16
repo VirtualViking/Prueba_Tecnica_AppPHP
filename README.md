@@ -23,18 +23,18 @@ Se necesita de Git, Composer y PHP 8.3 o superior con las extensiones `fileinfo`
 
 En caso no esten instaladas en la maquina, realizar lo siguiente desde la terminal de powershell
 
- Instalar Git y PHP:
+ 1. Instalar Git y PHP:
 
    ```powershell
    winget install --id Git.Git -e
    winget install --id PHP.PHP.8.3 -e
    ```
 
-Cerrar PowerShell y abrirlo de nuevo, para que reconozca los programas instalados
+2. Cerrar PowerShell y abrirlo de nuevo, para que reconozca los programas instalados
 
-Instalar Composer con `Composer-Setup.exe`, desde https://getcomposer.org/download/. Si ofrece crear el archivo `php.ini`, aceptar.
+3. Instalar Composer con `Composer-Setup.exe`, desde https://getcomposer.org/download/. Si ofrece crear el archivo `php.ini`, aceptar.
 
-Activar las extensiones:
+4. Activar las extensiones:
 
    ```powershell
    $ini = php -r "echo php_ini_loaded_file();"
@@ -42,7 +42,7 @@ Activar las extensiones:
    (Get-Content $ini) -replace '^\s*;\s*extension=(fileinfo|mbstring|openssl|pdo_sqlite|sqlite3|zip)\s*$', 'extension=$1' | Set-Content $ini
    ```
 
-Comprobar que aparecen las seis:
+5. Comprobar que aparecen las seis extensiones:
 
    ```powershell
    php -m | Select-String "fileinfo|mbstring|openssl|pdo_sqlite|sqlite3|zip"
@@ -61,33 +61,33 @@ Crear una carpeta con el nombre Prueba_Tecnica_AppPHP en el PC y luego dentro de
    code .
    ```
 
-3. Instalar las dependencias desde powershell:
+2. Instalar las dependencias desde powershell:
 
    ```bash
    composer install
    ```
 
-4. Configurar el entorno. El archivo `.env.example` ya viene listo para usar SQLite:
+3. Configurar el entorno. El archivo `.env.example` ya viene listo para usar SQLite:
 
    ```bash
    php -r "copy('.env.example', '.env');"
    php artisan key:generate
    ```
 
-5. Crea la base de datos y sus tablas:
+4. Crea la base de datos y sus tablas:
 
    ```bash
    php -r "touch('database/database.sqlite');"
    php artisan migrate
    ```
 
-6. Inicia el servidor:
+5. Inicia el servidor:
 
    ```bash
    php artisan serve
    ```
 
-7. Abrir http://127.0.0.1:8000/tareas
+6. Abrir http://127.0.0.1:8000/tareas
 
 ## Pruebas
 
