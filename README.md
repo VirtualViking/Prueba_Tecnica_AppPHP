@@ -108,3 +108,4 @@ Las pruebas usan una base de datos temporal en memoria, así que no modifican la
 - [RESPUESTAS.md](RESPUESTAS.md): teoría
 - [CONSULTAS.sql](CONSULTAS.sql): consultas SQL
 - [IA.md](IA.md): uso de herramientas de IA
+- [QA.md](QA.md): Casos de pruebas y Bugs 
