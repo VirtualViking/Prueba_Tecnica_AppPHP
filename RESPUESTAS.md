@@ -46,11 +46,11 @@ Le diría por privado y pido el cambio antes de aprobar el código. Si ya se sub
 
 ### 11. Una consulta que antes respondía rápido ahora tarda varios segundos porque la tabla creció a cientos de miles de registros. ¿Qué revisarías?
 
-Empezaría con `EXPLAIN` para ver si está recorriendo toda la tabla y si faltan índices en las columnas del `WHERE`, `JOIN` u `ORDER BY`. 
+Usaria EXPLAIN para ver si está recorriendo toda la tabla y si faltan índices en las columnas del `WHERE`, `JOIN` u `ORDER BY`. 
 
 ### 12. Te asignan una tarea cuyo requisito es ambiguo, tu líder no responde hasta mañana y la entrega es hoy. ¿Qué haces?
 
-Busco aclararlo con la documentación del proyecto, tareas parecidas o un compañero que conozca el tema. Si no funciona, tomo una decision más razonable y fácil de cambiar, y entrego a tiempo. Le dejo escrito a mi líder qué asumí, por qué y qué alternativa había.
+Busco aclararlo con la documentación del proyecto, tareas parecidas o un compañero que conozca el tema. Si no funciona, tomo una decision razonable y entrego a tiempo. Le dejo escrito a mi líder qué hice, por qué y qué alternativa había.
 
 ### 13. Explica la diferencia entre una prueba unitaria, una de integración y una end-to-end. Da un ejemplo de cada una usando la app de tareas de la Parte 3.
 
