@@ -34,7 +34,7 @@ Es el gestor de dependencias de PHP. `composer install` instala las versiones gu
 
 ### 8. Un usuario reporta: "Creo una tarea, le doy guardar y no pasa nada". ¿Qué pasos sigues para encontrar la causa?
 
-Primero intento reproducirlo con los mismos datos y el mismo navegador del usuario. Luego miro en las herramientas del navegador si hay errores en la consola y si la petición POST sale y con qué código responde. Si no sale, el problema está en el formulario;
+Primero intento reproducirlo con los mismos datos y el mismo navegador del usuario. Luego miro en las herramientas del navegador si hay errores en la consola y si la petición POST sale y con qué código responde.
 
 ### 9. Tu código funciona en tu computador, pero en el servidor muestra "Error 500". ¿Qué revisas primero y por qué?
 
