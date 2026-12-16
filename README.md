@@ -2,9 +2,9 @@
 
 Mini-aplicación de gestión de tareas personales desarrollada en Laravel. Permite crear, editar, completar y eliminar tareas, sin necesidad de registrarse.
 
-- **Desarrolador:** Sebastián Castañeda Hoyos
+- **Desarrollador:** Sebastián Castañeda Hoyos
 - **Perfil a aplicar:** Desarrollo
-- **Demo:** https://mis-tareas-3tgg.onrender.com/tareas
+- **Demo publica:** https://mis-tareas-3tgg.onrender.com/tareas
 
 ## Stack
 
@@ -14,6 +14,8 @@ Mini-aplicación de gestión de tareas personales desarrollada en Laravel. Permi
 - Bootstrap 5.3 desde CDN
 - PHPUnit para las pruebas
 - Docker y Render para el despliegue
+
+- - **Render y Neon:** solo se usan para la demo pública. Para correr el proyecto localmente no se necesita ninguno de los dos.
 
 ## Cómo correr el proyecto localmente
 
@@ -56,7 +58,7 @@ Crear una carpeta con el nombre Prueba_Tecnica_AppPHP en el PC y luego dentro de
    ```bash
    git clone https://github.com/VirtualViking/Prueba_Tecnica_AppPHP.git
    cd Prueba_Tecnica_AppPHP
-   code . (Para abrir repo en VS)
+   code .
    ```
 
 3. Instalar las dependencias desde powershell:
